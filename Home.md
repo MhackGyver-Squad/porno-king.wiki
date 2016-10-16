@@ -1,7 +1,7 @@
 Welcome to the porno-king wiki!
 
 In this wiki we will describe:
-- commands usages
+- [commands usages](https://github.com/mhackgyver-squad/porno-king/wiki)
 - embedded server usages
 - how to contribute
 - development environment and methods
