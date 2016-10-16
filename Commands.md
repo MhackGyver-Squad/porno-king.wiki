@@ -7,6 +7,11 @@ Each combination of ports are tested while the right sequence does not appear.
 
 When the right sequence is found porno-king print her on the standard output.
 
+### Synopsis
+```shell
+$ porn scan <host> <port[:proto]> [port[:proto]] ...
+```
+
 ### Arguments
 #### Ports 
 The ports sequence to test on server
