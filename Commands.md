@@ -32,3 +32,9 @@ If protocol are not specified TCP is used by default.
 The host to test
 
 Host can be an IPv4 address or a domain name.
+
+### Options
+#### -t / --timeout
+User timeout define
+
+Timeout option must be an floating value
